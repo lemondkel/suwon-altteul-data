@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><body>sending…<script>
+(async()=>{const out=[];for(const f of ['header_3840x1646.png','search_3840x2560.png']){out.push({name:f,buf:await (await fetch(f)).arrayBuffer()});}
+window.opener.postMessage({cl:out},'https://appstoreconnect.apple.com');document.body.textContent='sent';setTimeout(()=>window.close(),1500)})().catch(e=>document.body.textContent='error '+e);
+</script>
